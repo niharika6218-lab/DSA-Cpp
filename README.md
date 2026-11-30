@@ -141,6 +141,7 @@
 | [0200-number-of-islands](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0547-number-of-provinces/) | Medium |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
+| [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -148,6 +149,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,5 +188,18 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0547-number-of-provinces/) | Medium |
+| [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
 | [0997-find-the-town-judge](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0997-find-the-town-judge/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
