@@ -38,6 +38,7 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -45,6 +46,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0141-linked-list-cycle/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Recursion
@@ -67,6 +69,7 @@
 | [0001-two-sum](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0013-roman-to-integer/) | Easy |
 | [0041-first-missing-positive](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0041-first-missing-positive/) | Hard |
+| [0141-linked-list-cycle](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0141-linked-list-cycle/) | Easy |
 | [0217-contains-duplicate](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -202,4 +205,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0743-network-delay-time/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/niharika6218-lab/DSA-Cpp/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
